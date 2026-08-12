@@ -6,14 +6,14 @@ pipeline {
         stage('Compile') {
             steps {
                 echo 'Compiling Java Program...'
-                bat 'javac SubNum.java'
+                bat 'javac SubNumbers.java'
             }
         }
 
         stage('Run') {
             steps {
                 echo 'Running Java Program...'
-                bat 'java SubNum'
+                bat 'java SubNumbers.java'
             }
         }
     }
